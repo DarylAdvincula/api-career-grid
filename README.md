@@ -4,21 +4,6 @@ Career Grid is a JobStreet-inspired recruitment platform for applicants, employe
 
 This repository contains the ASP.NET Core backend. The companion React application is in `../frontend-career-grid`.
 
-## Documentation
-
-Start with the [documentation index](docs/README.md).
-
-| Document | Purpose |
-| --- | --- |
-| [Product requirements](docs/product-requirements.md) | Scope, roles, workflows, permissions, and acceptance criteria |
-| [Architecture](docs/architecture.md) | Current structure and proposed application design |
-| [Data model](docs/data-model.md) | Entities, relationships, enums, constraints, and integrity gaps |
-| [API specification](docs/api-specification.md) | Proposed HTTP contracts and access rules |
-| [Frontend specification](docs/frontend-specification.md) | Pages, navigation, components, and interaction behavior |
-| [Development guide](docs/development-guide.md) | Installation, configuration, commands, and troubleshooting |
-| [Quality and operations](docs/quality-and-operations.md) | Security, testing, deployment, and operational requirements |
-| [Roadmap and decisions](docs/roadmap-and-decisions.md) | Implementation sequence, known gaps, and unresolved decisions |
-
 ## Quick start
 
 Install a .NET SDK capable of targeting .NET 8 and a reachable SQL Server instance. From this repository:
@@ -43,8 +28,4 @@ dotnet build CG.sln --no-restore
 dotnet test CG.tests/CG.Tests.csproj --no-restore
 ```
 
-The test project currently has no test classes and is not included in `CG.sln`. A successful test command must not be treated as evidence of passing tests when discovery reports zero tests.
 
-## Documentation conventions
-
-**Current** means verified in the workspace. **Proposed** means an implementation specification, not functionality already delivered. **Decision needed** means the product or technical policy is unresolved. See [roadmap and decisions](docs/roadmap-and-decisions.md) before treating proposed rules as final.
