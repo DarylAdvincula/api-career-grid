@@ -4,16 +4,6 @@ Career Grid is a JobStreet-inspired recruitment platform for applicants, employe
 
 This repository contains the ASP.NET Core backend. The companion React application is in `../frontend-career-grid`.
 
-## Project status
-
-As reviewed on October 6, 2026:
-
-- Implemented: 14 entity models, EF Core SQL Server configuration, an initial migration, and 13 repository interfaces and implementations registered in dependency injection.
-- Missing: business API controllers, controller route mapping, authentication, authorization, application services, resume file storage, and automated test cases.
-- The frontend renders the Vite starter page and has no API integration.
-
-The solution builds, but it does not yet provide a usable recruitment API. `CG/CG.http` contains a leftover `/weatherforecast` request; that endpoint is not implemented.
-
 ## Documentation
 
 Start with the [documentation index](docs/README.md).
